@@ -46,32 +46,18 @@ Flux does the opposite:
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/01-hero.png" alt="Flux landing page"><br><sub><b>Landing page</b> · Liquid-marble background and animated device link</sub></td>
-    <td width="50%"><img src="docs/screenshots/03-pairing.png" alt="Pairing code and QR code"><br><sub><b>Create a session</b> · Pairing code and QR for the other device</sub></td>
+    <td width="50%"><img src="docs/screenshots/01-landing.png" alt="Flux landing page"><br><sub><b>Landing page</b> · Share. Receive. Disappear.</sub></td>
+    <td width="50%"><img src="docs/screenshots/02-features.png" alt="Flux features section"><br><sub><b>Features</b> · Peer-to-peer transfers and privacy-focused design.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/04-verify.png" alt="Verification number shown for both devices to compare"><br><sub><b>Verify</b> · Both devices show the same 6-digit number</sub></td>
-    <td width="50%"><img src="docs/screenshots/05-incoming.png" alt="Receiver reviews incoming files"><br><sub><b>Review</b> · The receiver sees the files before accepting</sub></td>
+    <td width="50%"><img src="docs/screenshots/03-privacy.png" alt="Flux privacy section"><br><sub><b>Privacy</b> · How Flux approaches private file sharing.</sub></td>
+    <td width="50%"><img src="docs/screenshots/04-send-empty.png" alt="Flux send screen before selecting files"><br><sub><b>Choose files</b> · Start a transfer from the sender workspace.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/06-progress.png" alt="Live transfer progress"><br><sub><b>Transfer</b> · Progress, speed, time left and connection type</sub></td>
-    <td width="50%"><img src="docs/screenshots/07-complete.png" alt="Session ended confirmation"><br><sub><b>Disappear</b> · The session ends and keys are released</sub></td>
+    <td width="50%"><img src="docs/screenshots/05-send-selected.png" alt="Selected files in the Flux sender workspace"><br><sub><b>Selected files</b> · Review files before creating a session.</sub></td>
+    <td width="50%"><img src="docs/screenshots/06-receive.png" alt="Flux receiver and pairing screen"><br><sub><b>Receive</b> · Join a transfer from the receiving device.</sub></td>
   </tr>
 </table>
-
-<details>
-<summary><b>More screenshots</b></summary>
-<br>
-<table>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/02-how-it-works.png" alt="How it works section"><br><sub>How it works</sub></td>
-    <td width="50%"><img src="docs/screenshots/02b-send.png" alt="Choosing files to send"><br><sub>Choosing files to send</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="docs/screenshots/08-mobile.png" alt="Flux on a phone" height="520"><br><sub>Mobile layout</sub></td>
-  </tr>
-</table>
-</details>
 
 ## Features
 
