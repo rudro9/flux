@@ -1,0 +1,29 @@
+@import "tailwindcss" source("../src");
+
+@theme {
+  --color-midnight: #0a1931;
+  --color-powder: #b3cfe5;
+  --color-ocean: #4a7fa7;
+  --color-deep: #1a3d63;
+  --color-snow: #f6fafd;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", "Manrope Variable", system-ui, sans-serif;
+  --font-sans: "Manrope Variable", "Manrope", "Inter Variable", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; background: var(--color-midnight); }
+body { margin: 0; color: var(--color-snow); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+
+/* Liquid background motion (slow drifts, GPU-friendly transforms only) */
+@keyframes drift-a { 0%,100% { transform: translate3d(-6%,-4%,0) scale(1); } 50% { transform: translate3d(8%,6%,0) scale(1.15); } }
+@keyframes drift-b { 0%,100% { transform: translate3d(6%,4%,0) scale(1.1); } 50% { transform: translate3d(-8%,-6%,0) scale(.95); } }
+@keyframes wave { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
+.blob-a { animation: drift-a 26s ease-in-out infinite; }
+.blob-b { animation: drift-b 32s ease-in-out infinite; }
+.wave-1 { animation: wave 60s linear infinite; }
+.wave-2 { animation: wave 90s linear infinite reverse; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .blob-a, .blob-b, .wave-1, .wave-2 { animation: none; }
+  .particle { display: none; }
+}
